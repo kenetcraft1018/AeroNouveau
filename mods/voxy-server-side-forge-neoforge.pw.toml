@@ -1,0 +1,13 @@
+name = "Voxy Server Side Horizon"
+filename = "vss-0.3.5-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f4fa439812752844c3e7e8d84cd3ef007b5fc58a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9080471
+project-id = 1591852
