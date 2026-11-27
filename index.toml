@@ -9,8 +9,20 @@ file = "config/DistantHorizons.toml"
 hash = "214689679655dc02f0e911ea12e0607b4daa797c70b0429cf832c51f90903854"
 
 [[files]]
+file = "config/alltheleaks.json"
+hash = "806cc7a701edb0c473cd5067ca8aad11d9ab63d91b3ba1f3fa846329c1be3962"
+
+[[files]]
+file = "config/everycomp-hazardous.toml"
+hash = "cd1ea97aefdb8ef90f112d02a3ab30b6ff64fc2369e158fc870665d1666a3ffb"
+
+[[files]]
 file = "config/iris.properties"
 hash = "20fe17b6951d38415718088c2990d566be3cab2e3dde41db964a155dffdfe08c"
+
+[[files]]
+file = "config/modernfix-mixins.properties"
+hash = "72187c78d0569172c8c41b02bc862eac6c264b7d12aaa9979d018cbcf5993ba7"
 
 [[files]]
 file = "config/numismatics-common.toml"
@@ -25,12 +37,25 @@ file = "config/sodium-options.json"
 hash = "fd1432a89492c09f3bd008be6380b2edba3ec98bf15f4b5b307fa4277883ab4b"
 
 [[files]]
+file = "config/voxy-config.json"
+hash = "b485a7b4ebee5adc4d7c322efccf8431202521b11c20df22fcb1d7ea08b333a3"
+
+[[files]]
+file = "config/vss-server-config.json"
+hash = "23637375a7dbb867b8bd7b89ec5ae084f7e5e9d7ce8abc4e1795ae41daa32f67"
+
+[[files]]
 file = "config/xaerohud.txt"
 hash = "6de57f88c55043cfafb952219205e2080da514284c822a277cd9f1ef804f0def"
 
 [[files]]
 file = "disabled/chunky-pregenerator-forge.pw.toml"
 hash = "7be63eaec6a70605f2f21cc30f0889fb27978c2e2fe62ee4584210502289e77d"
+metafile = true
+
+[[files]]
+file = "disabled/distanthorizons.pw.toml"
+hash = "10bb7ec65196e7cb6374a3e17aacc56c0ba2e36275ac8747f163ca8fa8a450af"
 metafile = true
 
 [[files]]
@@ -547,11 +572,6 @@ metafile = true
 [[files]]
 file = "mods/deployer.pw.toml"
 hash = "b5f93c7de7f0b296533f51c53536c5258a8896c4e30f0fc1bdc3c51fa3b60cb5"
-metafile = true
-
-[[files]]
-file = "mods/distanthorizons.pw.toml"
-hash = "10bb7ec65196e7cb6374a3e17aacc56c0ba2e36275ac8747f163ca8fa8a450af"
 metafile = true
 
 [[files]]
@@ -1202,6 +1222,10 @@ file = "mods/rogues-neoforge-3.1.1+1.21.1.jar"
 hash = "d3af832dc1059e42bc0a0c9c0e9cc8f1011286f1d098ef03d05407d7c9477484"
 
 [[files]]
+file = "mods/roxy-1.21.1-NeoForge-0.4.2.jar"
+hash = "86934aaca2c49b15a16d4e60341346f0e82fc63997c6b8e2efdb8b19af3313fb"
+
+[[files]]
 file = "mods/sable.pw.toml"
 hash = "f21e2db6083eb58ee1b96630cf345c38ee7b93296da7990f27155480f3f2b6e1"
 metafile = true
@@ -1422,9 +1446,12 @@ file = "mods/visualborder-1.0.0.jar"
 hash = "57b7bc5e651eac9c1f810bc15b3a7a3ada8a7596329f2ad6f8adacc8465253bd"
 
 [[files]]
-file = "mods/voxy-server-side-forge-neoforge.pw.toml"
-hash = "2f3db6df5d844c817e4648b14cdef8992de81a685390c99679bb46430f2ccded"
-metafile = true
+file = "mods/voxy-0.2.16-beta+1.21.11.jar"
+hash = "7f8226cf64a4f5dc064e1075965714b718ac5f42fb28f826135a37c64e66e10b"
+
+[[files]]
+file = "mods/vss-0.3.7-neoforge-1.21.1.jar"
+hash = "fef52ece556a7182f7024f92d18755a0eb4e2ba81dae4c333eeb8fdc288054dc"
 
 [[files]]
 file = "mods/what-are-they-up-to.pw.toml"
@@ -1555,6 +1582,10 @@ metafile = true
 file = "mods/zfastnoise.pw.toml"
 hash = "4652700ee06b6435101176e2b633dfdddb46fc16cbdc376417e4e00ad26468f6"
 metafile = true
+
+[[files]]
+file = "mods/zstdnet-1.21.1-neoforge-1.5.0.jar"
+hash = "cd5e0246b582d2a64e7d6cafc8b0ae64dba42e88872fea1220d0652ae1efa0bb"
 
 [[files]]
 file = "options.txt"
