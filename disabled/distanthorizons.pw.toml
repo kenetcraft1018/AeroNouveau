@@ -11,8 +11,3 @@ hash = "758d9591bb63a7851d368b6439135ec35ceb3b22e35723fca26433c4069be87c4098a23e
 [update.modrinth]
 mod-id = "uCdwusMi"
 version = "Ez3cx7Yd"
-
-[option]
-optional = true
-description = "Distant Horizons LOD Far Render"
-default = true

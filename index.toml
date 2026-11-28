@@ -5,10 +5,6 @@ file = "LICENSE"
 hash = "669e73117059ca1bef39df83b069dfd90161638114bc896ab1bd6fca20703fef"
 
 [[files]]
-file = "config/DistantHorizons.toml"
-hash = "214689679655dc02f0e911ea12e0607b4daa797c70b0429cf832c51f90903854"
-
-[[files]]
 file = "config/alltheleaks.json"
 hash = "806cc7a701edb0c473cd5067ca8aad11d9ab63d91b3ba1f3fa846329c1be3962"
 
@@ -38,7 +34,11 @@ hash = "fd1432a89492c09f3bd008be6380b2edba3ec98bf15f4b5b307fa4277883ab4b"
 
 [[files]]
 file = "config/voxy-config.json"
-hash = "b485a7b4ebee5adc4d7c322efccf8431202521b11c20df22fcb1d7ea08b333a3"
+hash = "fa4d6f478acc6c0fcfc99c1f61bee6ff4cf37a3cb31d088a3b62b32343271abe"
+
+[[files]]
+file = "config/vss-client-config.json"
+hash = "917cc344886e5a14f32ed6f516858e12e82a436aae5227b448d030578bac0ddc"
 
 [[files]]
 file = "config/vss-server-config.json"
@@ -47,16 +47,6 @@ hash = "23637375a7dbb867b8bd7b89ec5ae084f7e5e9d7ce8abc4e1795ae41daa32f67"
 [[files]]
 file = "config/xaerohud.txt"
 hash = "6de57f88c55043cfafb952219205e2080da514284c822a277cd9f1ef804f0def"
-
-[[files]]
-file = "disabled/chunky-pregenerator-forge.pw.toml"
-hash = "7be63eaec6a70605f2f21cc30f0889fb27978c2e2fe62ee4584210502289e77d"
-metafile = true
-
-[[files]]
-file = "disabled/distanthorizons.pw.toml"
-hash = "10bb7ec65196e7cb6374a3e17aacc56c0ba2e36275ac8747f163ca8fa8a450af"
-metafile = true
 
 [[files]]
 file = "mods/BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar"
@@ -1061,6 +1051,10 @@ hash = "e74d1dbb803ac46a9cfcfe8fd0eb5bd2a6e1c0483a5bbdb1b08e895a7d61973d"
 metafile = true
 
 [[files]]
+file = "mods/neo-voxy-0.5.0-beta.2-mc1.21.1-neoforge.jar"
+hash = "feca386713e67431346eac3c133ebe9556bc2497b2c589c034d61d2d7286a62b"
+
+[[files]]
 file = "mods/no-chat-reports.pw.toml"
 hash = "26aca541ff9f149ef8bfdf69efb258d23339affd9fba4612bddd01e759fb0ffd"
 metafile = true
@@ -1220,10 +1214,6 @@ metafile = true
 [[files]]
 file = "mods/rogues-neoforge-3.1.1+1.21.1.jar"
 hash = "d3af832dc1059e42bc0a0c9c0e9cc8f1011286f1d098ef03d05407d7c9477484"
-
-[[files]]
-file = "mods/roxy-1.21.1-NeoForge-0.4.2.jar"
-hash = "86934aaca2c49b15a16d4e60341346f0e82fc63997c6b8e2efdb8b19af3313fb"
 
 [[files]]
 file = "mods/sable.pw.toml"
@@ -1444,10 +1434,6 @@ metafile = true
 [[files]]
 file = "mods/visualborder-1.0.0.jar"
 hash = "57b7bc5e651eac9c1f810bc15b3a7a3ada8a7596329f2ad6f8adacc8465253bd"
-
-[[files]]
-file = "mods/voxy-0.2.16-beta+1.21.11.jar"
-hash = "7f8226cf64a4f5dc064e1075965714b718ac5f42fb28f826135a37c64e66e10b"
 
 [[files]]
 file = "mods/vss-0.3.7-neoforge-1.21.1.jar"
