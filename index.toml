@@ -660,8 +660,9 @@ hash = "ac4e0cf6211625b432284e8f057592a2a0fa1c2fc33b94f9bf710153c4b79522"
 metafile = true
 
 [[files]]
-file = "mods/entityculling-neoforge-1.10.5-mc1.21.1.jar"
-hash = "2eacd2bada39bf1d1ef695736646790c619c0e6cdeaf3d7e3cfc9139d26fae02"
+file = "mods/entityculling.pw.toml"
+hash = "2245e143a7f25789d22a1807aeb0b240aba3bf542fe280d5759de9c49c48c564"
+metafile = true
 
 [[files]]
 file = "mods/estrogen.pw.toml"
